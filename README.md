@@ -77,3 +77,14 @@ Always re-check the current price and grouping on https://anbalu.top before rely
 ## Disclosure
 
 Maintained by the Anbalu team as official documentation/examples. No trial, pricing, or support terms are promised here — see https://anbalu.top for current terms.
+
+## Resources
+
+- Website: https://anbalu.top
+- Guide (使用指南): https://anbalu.top/guide/
+- Tutorials (新手教程): https://anbalu.top/tutorials/
+- Pricing (价格明细): https://anbalu.top/pricing/
+
+
+
+
